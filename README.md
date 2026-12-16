@@ -1,3 +1,34 @@
+# Programas-Ejemplos-Java
+
+> **Esta es una recopilación, no obra mía.** Reuní estos ejemplos mientras aprendía Java, para estudiarlos y tenerlos a mano. El código, los ejercicios y los apuntes son de sus autores, que aparecen abajo. Todo el crédito es de ellos y les agradezco compartir su trabajo con la comunidad. — [Rafael Reyes](https://github.com/rafareyesarq)
+
+Si quieres aprender con este material, ve a la fuente original: allí está actualizado, completo y explicado por quien lo escribió.
+
+## Créditos y agradecimientos
+
+| Autor o fuente | Qué hay de su trabajo en este repo | Original |
+| --- | --- | --- |
+| **Luis José Sánchez** | Ejemplos y soluciones de los ejercicios del libro *Aprende Java con Ejercicios* (carpetas 01 a 13, archivos `S##Ejercicio##`) | [leanpub.com/aprendejava](https://leanpub.com/aprendejava) |
+| **picodotdev** (*Blog Bitix*) | Ejemplos de los paquetes `io.github.picodotdev.blogbitix…`: los `HolaMundo…` de la carpeta 01, y buena parte de las carpetas 14, 16 y 22 a 75 (excepciones, concurrencia, DDD y arquitectura hexagonal, regex, Spring Boot, Tapestry, Nginx y más) | [github.com/picodotdev](https://github.com/picodotdev) |
+| **Benjamin Winterberg** | *java8-tutorial* (carpeta 08), con licencia MIT; su archivo `LICENSE` está incluido | [github.com/winterbe/java8-tutorial](https://github.com/winterbe/java8-tutorial) |
+| **vacax** | Ejemplos *TepJava* de la PUCMM (paquetes `edu.pucmm.tepjava…`, carpeta 09) | — |
+| **JuanDMeGon** | Ejemplos de condicionales, ciclos, POO y buenas prácticas (carpetas 01, 04, 09, 18 y 19) | — |
+| **Gayle Laakmann McDowell**, *Cracking the Coding Interview* | Carpetas cuyos nombres y ejercicios coinciden con los capítulos y preguntas del libro (17 *Big O*, 21 estructuras de datos, 22 manipulación de bits y `Ch 13. Java` en la 09) | — |
+| **alxgcrz** | Los apuntes de Java que siguen en este README, con licencia CC BY-SA 4.0; el archivo `LICENSE.md` corresponde a esos apuntes | [github.com/alxgcrz/apuntes-general](https://github.com/alxgcrz/apuntes-general) |
+| **Manual Web** | Los códigos de `README Manual.md` | [manualweb.net/tutorial-java](http://www.manualweb.net/tutorial-java/) |
+| **IngEspino**, **jaguilar** (`madth3.swing`), **jdelgado**, **Feffo Calendino** ([lineadecodigo.com](http://lineadecodigo.com/author/feffon/)) | Ejemplos sueltos de fechas (76), Swing (70) y POO (09) | — |
+| Librerías de terceros | Chart.js, Moment.js, Sinon.js, jQuery, Materialize y Bootstrap, dentro de algunos ejemplos web | Cada una con su propia licencia |
+
+Hay carpetas cuyo autor no pude identificar (entre otras 12 a 15, 20, 63, 64, 67, 69 y 74). **Si reconoces tu trabajo aquí, abre un *issue*** y agrego tu nombre o retiro el material, como prefieras.
+
+## Licencias
+
+Cada parte conserva la licencia de su autor. Este repo no cambia ni amplía esos derechos: no lo uses como si fuera obra de Rafael Reyes, y antes de reutilizar algo revisa la licencia en la fuente original.
+
+---
+
+*Lo que sigue es el contenido original de la recopilación: la presentación del libro de Luis José Sánchez y los apuntes de Java de alxgcrz.*
+
 # APRENDE JAVA CON EJERCICIOS
     Ejemplos y soluciones a los ejercicios del libro **"Aprende Java con Ejercicios"**.
     <a href="https://leanpub.com/aprendejava">![Aprende Java con Ejercicios](title_page.png)</a>
